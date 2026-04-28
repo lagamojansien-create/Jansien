@@ -1,0 +1,296 @@
+# Eco-Friendly GMO Awareness Website
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco GMO Awareness</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#eef7ee;
+            color:#2f4f2f;
+            line-height:1.6;
+        }
+
+        header{
+            background:linear-gradient(to right, #2e8b57, #66bb6a);
+            color:white;
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        header h1{
+            font-size:48px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:18px;
+        }
+
+        nav{
+            background:#1f5d3a;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#c8facc;
+        }
+
+        .hero{
+            background:url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+            height:350px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero h2{
+            background:rgba(0,0,0,0.5);
+            padding:20px;
+            border-radius:10px;
+            font-size:35px;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .section{
+            background:white;
+            margin-bottom:30px;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2{
+            color:#228b22;
+            margin-bottom:15px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .card{
+            background:#f4fff4;
+            padding:20px;
+            border-left:6px solid #4caf50;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            margin-bottom:10px;
+            color:#2e7d32;
+        }
+
+        .environment-box{
+            background:#dff5df;
+            padding:20px;
+            border-radius:10px;
+            margin-top:20px;
+        }
+
+        .quote{
+            background:#2e8b57;
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+            border-radius:15px;
+            margin-top:20px;
+        }
+
+        footer{
+            background:#1f5d3a;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:32px;
+            }
+
+            .hero h2{
+                font-size:24px;
+            }
+
+            nav a{
+                display:inline-block;
+                margin:10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Genetically Modified Organisms</h1>
+        <p>Understanding the Benefits and Risks of GMO Technology</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#advantages">Advantages</a>
+        <a href="#disadvantages">Disadvantages</a>
+        <a href="#environment">Environment</a>
+        <a href="#conclusion">Conclusion</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Eco-Friendly Innovation for the Future</h2>
+    </section>
+
+    <div class="container">
+
+        <section class="section" id="about">
+            <h2>What is GMO?</h2>
+            <p>
+                Genetically Modified Organisms (GMOs) are plants, animals,
+                or microorganisms whose DNA has been changed using genetic
+                engineering. GMOs are created to improve food production,
+                resistance to pests, and nutritional value.
+            </p>
+        </section>
+
+        <section class="section" id="advantages">
+            <h2>Advantages of GMO</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Higher Crop Yield</h3>
+                    <p>
+                        GMO crops can produce more food and help farmers
+                        increase productivity.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Pest Resistance</h3>
+                    <p>
+                        Some GMO plants resist insects naturally,
+                        reducing pesticide use.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Better Nutrition</h3>
+                    <p>
+                        Certain GMO foods contain added vitamins
+                        and nutrients for better health.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="disadvantages">
+            <h2>Disadvantages of GMO</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Environmental Concerns</h3>
+                    <p>
+                        GMO crops may affect biodiversity and natural ecosystems.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Possible Health Risks</h3>
+                    <p>
+                        Some people worry about possible allergic reactions
+                        or long-term health effects.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Economic Issues</h3>
+                    <p>
+                        GMO seeds can be expensive and may increase farmers'
+                        dependence on large companies.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="environment">
+            <h2>GMO and the Environment</h2>
+
+            <div class="environment-box">
+                <p>
+                    GMOs can help reduce food shortages and improve farming
+                    efficiency. However, scientists continue to study their
+                    long-term environmental impact. Responsible use of GMO
+                    technology is important for protecting nature and ensuring
+                    food security.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="conclusion">
+            <h2>Conclusion</h2>
+            <p>
+                GMO technology has both advantages and disadvantages.
+                It can improve food production, nutrition, and farming
+                efficiency, but it also raises environmental and health concerns.
+                Understanding GMO helps people make informed decisions about
+                science, agriculture, and the future of food.
+            </p>
+
+            <div class="quote">
+                <h3>“Science and nature should work together for a sustainable future.”</h3>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Eco GMO Awareness | Created for Educational Purposes</p>
+    </footer>
+
+</body>
+</html>
+```
